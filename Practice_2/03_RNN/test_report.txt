@@ -1,0 +1,8 @@
+......                                                                   [100%]
+============================== warnings summary ===============================
+Practice_2/03_RNN/test_model.py::test_saved_model_inference
+  C:\Users\1111\Desktop\кц\.venv\Lib\site-packages\torch\jit\_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+6 passed, 1 warning in 3.60s

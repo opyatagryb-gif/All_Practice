@@ -1,0 +1,32 @@
+{
+  "key": "01_linear_regression",
+  "task": "regression",
+  "kind": "sklearn",
+  "raw_count": 50744,
+  "real_train": 39241,
+  "fit_count": 39241,
+  "validation": 0,
+  "test": 9702,
+  "synthetic": 0,
+  "metrics": {
+    "MAE": 1.8439184174391174,
+    "RMSE": 2.72911708907217,
+    "R2": 0.7720348780764226
+  },
+  "baseline": {
+    "MAE": 4.2362676824700864,
+    "RMSE": 5.716164922697156,
+    "R2": -7.729958951818716e-05
+  },
+  "labels": [],
+  "extra": {
+    "cleaned": 48943,
+    "target": "comb08"
+  },
+  "sources": {
+    "vehicles.csv.zip": {
+      "bytes": 2233015,
+      "sha256": "5aedc6ba26b38ffbfa7c5995a3c686b51af7151b7becc63e350a4d94ca4e25b4"
+    }
+  }
+}

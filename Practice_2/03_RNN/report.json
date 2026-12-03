@@ -1,0 +1,36 @@
+{
+  "key": "03_rnn_jena_climate",
+  "task": "regression",
+  "kind": "torch",
+  "raw_count": 420551,
+  "real_train": 48989,
+  "fit_count": 48989,
+  "validation": 10455,
+  "test": 10396,
+  "synthetic": 0,
+  "metrics": {
+    "MAE": 0.4062138775816812,
+    "RMSE": 0.5842812997583046,
+    "R2": 0.9944055683541753
+  },
+  "baseline": {
+    "MAE": 0.6475065702249734,
+    "RMSE": 0.9048851126796794,
+    "R2": 0.9865816571315604
+  },
+  "labels": [],
+  "extra": {
+    "cleaned": 70032,
+    "epochs": 20,
+    "window": 24,
+    "mu": 9.109126922685139,
+    "sigma": 8.644619055945737,
+    "target_unit": "°C"
+  },
+  "sources": {
+    "jena_climate_2009_2016.csv.zip": {
+      "bytes": 13568290,
+      "sha256": "63d757501e92284a7de7cdbef0337f03b24e13ead7ac2b5b8c86a18d8e38ba5b"
+    }
+  }
+}

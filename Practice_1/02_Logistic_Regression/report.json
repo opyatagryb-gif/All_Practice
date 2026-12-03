@@ -1,0 +1,40 @@
+{
+  "key": "02_logistic_regression",
+  "task": "classification",
+  "kind": "sklearn",
+  "raw_count": 235795,
+  "real_train": 188086,
+  "fit_count": 188086,
+  "validation": 0,
+  "test": 47284,
+  "synthetic": 0,
+  "metrics": {
+    "Accuracy": 0.9851323915066407,
+    "Macro Precision": 0.9852071474769404,
+    "Macro Recall": 0.9843722138770198,
+    "Macro F1": 0.9847815839479608,
+    "ROC-AUC": 0.9953329019610333,
+    "PR-AUC (AP)": 0.9958377711660639
+  },
+  "baseline": {
+    "Accuracy": 0.5745283816935961,
+    "Macro Precision": 0.28726419084679805,
+    "Macro Recall": 0.5,
+    "Macro F1": 0.36488918737407655
+  },
+  "labels": [
+    "Легитимный",
+    "Фишинговый"
+  ],
+  "extra": {
+    "cleaned": 235370,
+    "dataset": "PhiUSIIL Phishing URL (UCI)",
+    "model_type": "logistic"
+  },
+  "sources": {
+    "phiusiil.zip": {
+      "bytes": 15376007,
+      "sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a"
+    }
+  }
+}

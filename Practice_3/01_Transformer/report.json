@@ -1,0 +1,56 @@
+{
+  "key": "01_bert_news_aggregator",
+  "task": "classification",
+  "kind": "transformer",
+  "raw_count": 422937,
+  "real_train": 30000,
+  "fit_count": 30000,
+  "validation": 5000,
+  "test": 7600,
+  "synthetic": 0,
+  "metrics": {
+    "Accuracy": 0.8794736842105263,
+    "Macro Precision": 0.8660398762448542,
+    "Macro Recall": 0.8627948667397427,
+    "Macro F1": 0.8643024009524796
+  },
+  "baseline": {
+    "Accuracy": 0.37934210526315787,
+    "Macro Precision": 0.09483552631578947,
+    "Macro Recall": 0.25,
+    "Macro F1": 0.13750834684727653
+  },
+  "labels": [
+    "Business",
+    "Science/Technology",
+    "Entertainment",
+    "Health"
+  ],
+  "extra": {
+    "cleaned": 404199,
+    "epochs": 3,
+    "max_length": 64,
+    "pretrained": "google/bert_uncased_L-2_H-128_A-2",
+    "trainable_parameters": 4386436,
+    "initial_encoder_sha256": "0acebbdf18ed97979c2a5d205d5785fb4bae30c9df08064823ca53150ebfd635",
+    "final_encoder_sha256": "5cc687cb2a3339bdc1b6f6109112d999bec311d869a8284850d2e60fb816f6e6"
+  },
+  "sources": {
+    "news_aggregator.zip": {
+      "bytes": 29224203,
+      "sha256": "1f5f08691f0ce576cb0b5cfdbcb8c55e0ec14dda8f3e07933da72c500338845a"
+    },
+    "bert_tiny_config.json": {
+      "bytes": 382,
+      "sha256": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39"
+    },
+    "bert_tiny_vocab.txt": {
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "bert_tiny_model.safetensors": {
+      "bytes": 17739144,
+      "sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "key": "03_decision_tree",
+  "task": "classification",
+  "kind": "sklearn",
+  "raw_count": 325834,
+  "real_train": 260640,
+  "fit_count": 260640,
+  "validation": 0,
+  "test": 65160,
+  "synthetic": 0,
+  "metrics": {
+    "Accuracy": 0.9977286678944137,
+    "Macro Precision": 0.9962272440143786,
+    "Macro Recall": 0.9974146865065345,
+    "Macro F1": 0.9968193667546175,
+    "ROC-AUC": 0.9990288788431837,
+    "PR-AUC (AP)": 0.9959394060828475
+  },
+  "baseline": {
+    "Accuracy": 0.7677409453652547,
+    "Macro Precision": 0.38387047268262736,
+    "Macro Recall": 0.5,
+    "Macro F1": 0.43430625249596305
+  },
+  "labels": [
+    "Другие культуры",
+    "Рапс"
+  ],
+  "extra": {
+    "cleaned": 325800,
+    "dataset": "UCI Crop Mapping (Winnipeg)",
+    "model_type": "tree"
+  },
+  "sources": {
+    "winnipeg_crop.zip": {
+      "bytes": 158060686,
+      "sha256": "6068727400df7cc12b397d572c9293220cba2515aed6d7573f40cf009a571c3a"
+    }
+  }
+}

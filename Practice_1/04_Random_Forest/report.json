@@ -1,0 +1,41 @@
+{
+  "key": "04_random_forest",
+  "task": "classification",
+  "kind": "sklearn",
+  "raw_count": 75000,
+  "real_train": 59762,
+  "fit_count": 59762,
+  "validation": 0,
+  "test": 14941,
+  "synthetic": 0,
+  "metrics": {
+    "Accuracy": 0.9785154942774915,
+    "Macro Precision": 0.9786521102280664,
+    "Macro Recall": 0.978581276209906,
+    "Macro F1": 0.9785858772694779
+  },
+  "baseline": {
+    "Accuracy": 0.20078977310755639,
+    "Macro Precision": 0.040157954621511276,
+    "Macro Recall": 0.2,
+    "Macro F1": 0.06688590379577504
+  },
+  "labels": [
+    "Arborio",
+    "Basmati",
+    "Ipsala",
+    "Jasmine",
+    "Karacadag"
+  ],
+  "extra": {
+    "cleaned": 74703,
+    "dataset": "Rice MSC Dataset (Koklu, Cinar, Taspinar)",
+    "model_type": "forest"
+  },
+  "sources": {
+    "rice_msc.zip": {
+      "bytes": 106290938,
+      "sha256": "6976eda44b734022edf0aaa0738860e949448eca423bf157c4e62eb4370be551"
+    }
+  }
+}

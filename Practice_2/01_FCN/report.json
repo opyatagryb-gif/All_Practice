@@ -1,0 +1,40 @@
+{
+  "key": "01_fcn_bank_marketing",
+  "task": "classification",
+  "kind": "torch",
+  "raw_count": 45211,
+  "real_train": 31648,
+  "fit_count": 31648,
+  "validation": 6782,
+  "test": 6781,
+  "synthetic": 0,
+  "metrics": {
+    "Accuracy": 0.7681757852824067,
+    "Macro Precision": 0.6176906170011017,
+    "Macro Recall": 0.7288563439175071,
+    "Macro F1": 0.6294556128110078,
+    "ROC-AUC": 0.7860451166413498,
+    "PR-AUC (AP)": 0.41878066651983065
+  },
+  "baseline": {
+    "Accuracy": 0.8846777761392125,
+    "Macro Precision": 0.44233888806960625,
+    "Macro Recall": 0.5,
+    "Macro F1": 0.4694053208137715
+  },
+  "labels": [
+    "no",
+    "yes"
+  ],
+  "extra": {
+    "cleaned": 45211,
+    "epochs": 20,
+    "features": 50
+  },
+  "sources": {
+    "bank_marketing.zip": {
+      "bytes": 1023843,
+      "sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.venv/
+.artifacts/
+.build_work/
+data_cache/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+Общие_ноутбуки/
+Для_GitHub/
